@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:18+09:00",
+ "generated_at": "2026-12-11T17:17+09:00",
  "store": {
   "name": "백납",
   "naver_url": "https://smartstore.naver.com/3000company"
@@ -2665,26 +2665,6 @@
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778389590",
    "coupang_url": "https://www.coupang.com/vp/products/9621789663",
-   "season_kind": "상시",
-   "peak_months": [],
-   "created_at": "2026-09-28"
-  },
-  {
-   "id": "13717407464",
-   "group_id": "G10004050",
-   "title": "(급냉)노랑 새조개살",
-   "category": "수산물",
-   "image": "https://t4n9332.github.io/witak-images/images/G10004050_thumb.jpg",
-   "price_from": 21000,
-   "options": [
-    {
-     "name": "0.2kg (10-15미)",
-     "price": 21000,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13778405528",
-   "coupang_url": "https://www.coupang.com/vp/products/9749122564",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -5771,16 +5751,16 @@
    "title": "무안 양파 (중대혼합) 3kg·5kg",
    "category": "채소",
    "image": "https://t4n9332.github.io/witak-images/images/G10005236_thumb.jpg",
-   "price_from": 9300,
+   "price_from": 10100,
    "options": [
     {
      "name": "3kg",
-     "price": 9300,
+     "price": 10100,
      "soldout": false
     },
     {
      "name": "5kg",
-     "price": 12100,
+     "price": 12200,
      "soldout": false
     }
    ],
@@ -7619,46 +7599,6 @@
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-11-11"
-  },
-  {
-   "id": "13816442573",
-   "group_id": "G10005553",
-   "title": "흑토마토(쿠마토) 로얄과 2kg",
-   "category": "채소",
-   "image": "https://t4n9332.github.io/witak-images/images/G10005553_thumb.jpg",
-   "price_from": 16100,
-   "options": [
-    {
-     "name": "2kg",
-     "price": 16100,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13878160289",
-   "coupang_url": "https://www.coupang.com/vp/products/9863546869",
-   "season_kind": "상시",
-   "peak_months": [],
-   "created_at": "2026-11-16"
-  },
-  {
-   "id": "13816442594",
-   "group_id": "G10005553",
-   "title": "흑토마토(쿠마토) 로얄과 5kg",
-   "category": "채소",
-   "image": "https://t4n9332.github.io/witak-images/images/G10005553_thumb.jpg",
-   "price_from": 33600,
-   "options": [
-    {
-     "name": "5kg",
-     "price": 33600,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13878160310",
-   "coupang_url": "https://www.coupang.com/vp/products/9863546869",
-   "season_kind": "상시",
-   "peak_months": [],
-   "created_at": "2026-11-16"
   }
  ]
 }
