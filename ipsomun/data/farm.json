@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:17+09:00",
+ "generated_at": "2026-12-14T17:17+09:00",
  "store": {
   "name": "백납",
   "naver_url": "https://smartstore.naver.com/3000company"
@@ -2808,7 +2808,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778421301",
-   "coupang_url": "https://www.coupang.com/vp/products/9865410155",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766182",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -2854,51 +2854,6 @@
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778422781",
    "coupang_url": "https://www.coupang.com/vp/products/9873177909",
-   "season_kind": "상시",
-   "peak_months": [],
-   "created_at": "2026-09-28"
-  },
-  {
-   "id": "13717424663",
-   "group_id": "G10000559",
-   "title": "오이 미니 1kg·2kg",
-   "category": "채소",
-   "image": "https://t4n9332.github.io/witak-images/images/G10000559_thumb.jpg",
-   "price_from": 12300,
-   "options": [
-    {
-     "name": "1kg (10개내외)",
-     "price": 12300,
-     "soldout": false
-    },
-    {
-     "name": "2kg (20개내외)",
-     "price": 18100,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13778422866",
-   "coupang_url": "https://www.coupang.com/vp/products/9873178054",
-   "season_kind": "상시",
-   "peak_months": [],
-   "created_at": "2026-09-28"
-  },
-  {
-   "id": "13717424687",
-   "group_id": "G10000559",
-   "title": "오이 미니 4kg",
-   "category": "채소",
-   "image": "https://t4n9332.github.io/witak-images/images/G10000559_thumb.jpg",
-   "price_from": 32600,
-   "options": [
-    {
-     "name": "4kg (40개내외)",
-     "price": 32600,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13778422891",
-   "coupang_url": "https://www.coupang.com/vp/products/9873178054",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3143,7 +3098,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778433372",
-   "coupang_url": "https://www.coupang.com/vp/products/9865410673",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766152",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3298,7 +3253,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778438771",
-   "coupang_url": "https://www.coupang.com/vp/products/9865410291",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766112",
    "season_kind": "시즌",
    "peak_months": [
     1,
@@ -3373,7 +3328,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778444078",
-   "coupang_url": "https://www.coupang.com/vp/products/9865410181",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766245",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3393,7 +3348,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778444085",
-   "coupang_url": "https://www.coupang.com/vp/products/9865410181",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766245",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3470,7 +3425,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778450327",
-   "coupang_url": "https://www.coupang.com/vp/products/9865409817",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766274",
    "season_kind": "시즌",
    "peak_months": [
     10,
@@ -3493,7 +3448,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778460849",
-   "coupang_url": "https://www.coupang.com/vp/products/9865410109",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766333",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3557,7 +3512,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778494335",
-   "coupang_url": "https://www.coupang.com/vp/products/9865409936",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766408",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3637,7 +3592,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778505778",
-   "coupang_url": "https://www.coupang.com/vp/products/9865410418",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766410",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -3707,7 +3662,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778514726",
-   "coupang_url": "https://www.coupang.com/vp/products/9865898550",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766489",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3784,7 +3739,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778534329",
-   "coupang_url": "https://www.coupang.com/vp/products/9865906203",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766520",
    "season_kind": "시즌",
    "peak_months": [
     7,
@@ -3852,7 +3807,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778547944",
-   "coupang_url": "https://www.coupang.com/vp/products/9865907732",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766644",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3897,7 +3852,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778552365",
-   "coupang_url": "https://www.coupang.com/vp/products/9865908472",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766597",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -4047,7 +4002,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778584215",
-   "coupang_url": "https://www.coupang.com/vp/products/9865916536",
+   "coupang_url": "https://www.coupang.com/vp/products/9874766676",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -5841,21 +5796,21 @@
    "title": "무안 양파 소",
    "category": "채소",
    "image": "https://t4n9332.github.io/witak-images/images/G10005239_thumb.jpg",
-   "price_from": 7900,
+   "price_from": 8400,
    "options": [
     {
      "name": "3kg",
-     "price": 7900,
+     "price": 8400,
      "soldout": false
     },
     {
      "name": "5kg",
-     "price": 10100,
+     "price": 10300,
      "soldout": false
     },
     {
      "name": "10kg",
-     "price": 15400,
+     "price": 16800,
      "soldout": false
     }
    ],
