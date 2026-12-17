@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:20+09:00",
+ "generated_at": "2026-12-17T17:17+09:00",
  "store": {
   "name": "백납",
   "naver_url": "https://smartstore.naver.com/3000company"
@@ -30,7 +30,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13732214703",
-   "coupang_url": "https://www.coupang.com/vp/products/9867857166",
+   "coupang_url": "https://www.coupang.com/vp/products/9877514681",
    "season_kind": "시즌",
    "peak_months": [
     8,
@@ -307,7 +307,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13732215207",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855179",
+   "coupang_url": "https://www.coupang.com/vp/products/9877511104",
    "season_kind": "시즌",
    "peak_months": [
     8,
@@ -336,7 +336,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13732215218",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855179",
+   "coupang_url": "https://www.coupang.com/vp/products/9877511104",
    "season_kind": "시즌",
    "peak_months": [
     8,
@@ -542,7 +542,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13732216732",
-   "coupang_url": "https://www.coupang.com/vp/products/9867854606",
+   "coupang_url": "https://www.coupang.com/vp/products/9877509362",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-08-24"
@@ -562,7 +562,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13732216738",
-   "coupang_url": "https://www.coupang.com/vp/products/9867854606",
+   "coupang_url": "https://www.coupang.com/vp/products/9877509362",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-08-24"
@@ -1537,41 +1537,21 @@
    "title": "신안 새우젓 + 멸치액젓",
    "category": "김치·반찬",
    "image": "https://t4n9332.github.io/witak-images/images/G10002059_thumb.jpg",
-   "price_from": 35800,
+   "price_from": 36400,
    "options": [
     {
      "name": "2kg",
-     "price": 35800,
+     "price": 36400,
      "soldout": false
     },
     {
      "name": "2kg (2개)",
-     "price": 40900,
+     "price": 42100,
      "soldout": false
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13745779624",
    "coupang_url": "https://www.coupang.com/vp/products/9720105665",
-   "season_kind": "상시",
-   "peak_months": [],
-   "created_at": "2026-09-04"
-  },
-  {
-   "id": "13685121653",
-   "group_id": "G10004895",
-   "title": "국내산 건홍합",
-   "category": "건어물",
-   "image": "https://t4n9332.github.io/witak-images/images/G10004895_thumb.jpg",
-   "price_from": 19100,
-   "options": [
-    {
-     "name": "0.5kg",
-     "price": 19100,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13745783306",
-   "coupang_url": "https://www.coupang.com/vp/products/9720108268",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-04"
@@ -1875,11 +1855,11 @@
    "title": "프리미엄 멸치 액젓 500ml (본)프리미엄",
    "category": "김치·반찬",
    "image": "https://t4n9332.github.io/witak-images/images/G10000267_thumb.jpg",
-   "price_from": 9900,
+   "price_from": 10300,
    "options": [
     {
      "name": "(본)프리미엄 멸치 액젓 500ml",
-     "price": 9900,
+     "price": 10300,
      "soldout": false
     }
    ],
@@ -2145,11 +2125,11 @@
    "title": "아귀 구이채",
    "category": "수산물",
    "image": "https://shop-phinf.pstatic.net/20261026_6/17929706449060NsiM_JPEG/2244845798433921_1945091856.jpg",
-   "price_from": 23500,
+   "price_from": 24000,
    "options": [
     {
      "name": "0.4kg",
-     "price": 23500,
+     "price": 24000,
      "soldout": false
     }
    ],
@@ -2205,11 +2185,11 @@
    "title": "원양산(급냉)한입 한치",
    "category": "수산물",
    "image": "https://t4n9332.github.io/witak-images/images/G10001477_thumb.jpg",
-   "price_from": 20200,
+   "price_from": 20700,
    "options": [
     {
      "name": "1kg (25-40미)",
-     "price": 20200,
+     "price": 20700,
      "soldout": false
     }
    ],
@@ -2285,11 +2265,11 @@
    "title": "원양산(급냉)통찜용 오징어",
    "category": "수산물",
    "image": "https://t4n9332.github.io/witak-images/images/G10001800_thumb.jpg",
-   "price_from": 21000,
+   "price_from": 21400,
    "options": [
     {
      "name": "1kg (7-15미)",
-     "price": 21000,
+     "price": 21400,
      "soldout": false
     }
    ],
@@ -2868,7 +2848,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778425629",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855155",
+   "coupang_url": "https://www.coupang.com/vp/products/9877511331",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -2888,7 +2868,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778425662",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855155",
+   "coupang_url": "https://www.coupang.com/vp/products/9877511331",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -2963,7 +2943,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778430034",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855532",
+   "coupang_url": "https://www.coupang.com/vp/products/9877511522",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -2983,7 +2963,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778430059",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855532",
+   "coupang_url": "https://www.coupang.com/vp/products/9877511522",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3253,7 +3233,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778440893",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855309",
+   "coupang_url": "https://www.coupang.com/vp/products/9877511609",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3273,7 +3253,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778440923",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855309",
+   "coupang_url": "https://www.coupang.com/vp/products/9877511609",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3429,11 +3409,11 @@
    "title": "원양산 반건조(파지)오징어",
    "category": "건어물",
    "image": "https://t4n9332.github.io/witak-images/images/G10002285_thumb.jpg",
-   "price_from": 32900,
+   "price_from": 34000,
    "options": [
     {
      "name": "1kg (6-14미 / 500g×2박스)",
-     "price": 32900,
+     "price": 34000,
      "soldout": false
     }
    ],
@@ -3522,7 +3502,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778500797",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855493",
+   "coupang_url": "https://www.coupang.com/vp/products/9877513851",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -3862,11 +3842,11 @@
    "title": "원양산 마른 오징어 (5미 중)",
    "category": "건어물",
    "image": "https://t4n9332.github.io/witak-images/images/G10004189_thumb.jpg",
-   "price_from": 23600,
+   "price_from": 24400,
    "options": [
     {
      "name": "0.2kg",
-     "price": 23600,
+     "price": 24400,
      "soldout": false
     }
    ],
@@ -3882,16 +3862,16 @@
    "title": "크림슨 포도 0.5kg·1kg",
    "category": "과일",
    "image": "https://t4n9332.github.io/witak-images/images/G10003225_thumb.jpg",
-   "price_from": 10900,
+   "price_from": 11100,
    "options": [
     {
      "name": "0.5kg",
-     "price": 10900,
+     "price": 11100,
      "soldout": false
     },
     {
      "name": "1kg",
-     "price": 15000,
+     "price": 15500,
      "soldout": false
     }
    ],
@@ -4042,11 +4022,11 @@
    "title": "원양산 마른 오징어 (5미 소)",
    "category": "건어물",
    "image": "https://t4n9332.github.io/witak-images/images/G10004190_thumb.jpg",
-   "price_from": 20700,
+   "price_from": 21400,
    "options": [
     {
      "name": "0.15kg",
-     "price": 20700,
+     "price": 21400,
      "soldout": false
     }
    ],
@@ -4131,11 +4111,11 @@
    "title": "원양산 반건조 오징어",
    "category": "건어물",
    "image": "https://t4n9332.github.io/witak-images/images/G10002297_thumb.jpg",
-   "price_from": 19200,
+   "price_from": 19900,
    "options": [
     {
      "name": "0.5kg (3-7미)",
-     "price": 19200,
+     "price": 19900,
      "soldout": false
     }
    ],
@@ -4475,7 +4455,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778665716",
-   "coupang_url": "",
+   "coupang_url": "https://www.coupang.com/vp/products/9869307689",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -4836,16 +4816,16 @@
    "title": "국내산 마른오징어 이내 0.75kg·1.5kg",
    "category": "건어물",
    "image": "https://t4n9332.github.io/witak-images/images/G10004646_thumb.jpg",
-   "price_from": 73800,
+   "price_from": 74100,
    "options": [
     {
      "name": "0.75kg (10미)",
-     "price": 73800,
+     "price": 74100,
      "soldout": false
     },
     {
      "name": "1.5kg (20미)",
-     "price": 139100,
+     "price": 139400,
      "soldout": false
     }
    ],
@@ -4940,7 +4920,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13788690460",
-   "coupang_url": "https://www.coupang.com/vp/products/9867854705",
+   "coupang_url": "https://www.coupang.com/vp/products/9877509439",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-03"
@@ -4960,7 +4940,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13790726601",
-   "coupang_url": "https://www.coupang.com/vp/products/9867854789",
+   "coupang_url": "https://www.coupang.com/vp/products/9877509483",
    "season_kind": "시즌",
    "peak_months": [
     9,
@@ -4992,26 +4972,6 @@
     2
    ],
    "created_at": "2026-10-05"
-  },
-  {
-   "id": "13735201361",
-   "group_id": "G10001601",
-   "title": "국내산 건홍합",
-   "category": "건어물",
-   "image": "https://t4n9332.github.io/witak-images/images/G10001601_thumb.jpg",
-   "price_from": 23500,
-   "options": [
-    {
-     "name": "0.5kg",
-     "price": 23500,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13796323894",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855343",
-   "season_kind": "상시",
-   "peak_months": [],
-   "created_at": "2026-10-07"
   },
   {
    "id": "13739159387",
@@ -5310,12 +5270,12 @@
     },
     {
      "name": "0.95kg (5미)",
-     "price": 37300,
+     "price": 37800,
      "soldout": false
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13807248409",
-   "coupang_url": "https://www.coupang.com/vp/products/9867856948",
+   "coupang_url": "https://www.coupang.com/vp/products/9877514816",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-13"
@@ -5326,16 +5286,16 @@
    "title": "원양산 반건조 오징어 [대왕특대] 1.9kg",
    "category": "건어물",
    "image": "https://t4n9332.github.io/witak-images/images/G10002286_thumb.jpg",
-   "price_from": 69000,
+   "price_from": 69800,
    "options": [
     {
      "name": "1.9kg (950g×2박스)",
-     "price": 69000,
+     "price": 69800,
      "soldout": false
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13807248425",
-   "coupang_url": "https://www.coupang.com/vp/products/9867856948",
+   "coupang_url": "https://www.coupang.com/vp/products/9877514816",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-13"
@@ -5396,16 +5356,16 @@
    "title": "원양산 반건조 오징어 [대]",
    "category": "건어물",
    "image": "https://t4n9332.github.io/witak-images/images/G10002290_thumb.jpg",
-   "price_from": 23400,
+   "price_from": 23600,
    "options": [
     {
      "name": "0.55kg (5미)",
-     "price": 23400,
+     "price": 23600,
      "soldout": false
     },
     {
      "name": "1.1kg (550g×2박스)",
-     "price": 41300,
+     "price": 41400,
      "soldout": false
     }
    ],
@@ -5421,11 +5381,11 @@
    "title": "원양산 반건조 오징어 [소]",
    "category": "건어물",
    "image": "https://t4n9332.github.io/witak-images/images/G10002292_thumb.jpg",
-   "price_from": 17400,
+   "price_from": 17800,
    "options": [
     {
      "name": "0.35kg (5미)",
-     "price": 17400,
+     "price": 17800,
      "soldout": false
     }
    ],
@@ -5705,7 +5665,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13823389975",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855391",
+   "coupang_url": "https://www.coupang.com/vp/products/9877514315",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-20"
@@ -5725,7 +5685,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13823390000",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855391",
+   "coupang_url": "https://www.coupang.com/vp/products/9877514315",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-20"
@@ -5755,7 +5715,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13823399263",
-   "coupang_url": "https://www.coupang.com/vp/products/9867855795",
+   "coupang_url": "https://www.coupang.com/vp/products/9877514480",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-20"
@@ -5788,57 +5748,6 @@
    "coupang_url": "https://www.coupang.com/vp/products/9783068447",
    "season_kind": "상시",
    "peak_months": [],
-   "created_at": "2026-10-20"
-  },
-  {
-   "id": "13762682305",
-   "group_id": "G10005207",
-   "title": "전라도 대봉감 5kg·5kg",
-   "category": "기타",
-   "image": "https://t4n9332.github.io/witak-images/images/G10005207_thumb.jpg",
-   "price_from": 22600,
-   "options": [
-    {
-     "name": "5kg (17-22과)",
-     "price": 22600,
-     "soldout": false
-    },
-    {
-     "name": "5kg (12-16과)",
-     "price": 27000,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13823976044",
-   "coupang_url": "https://www.coupang.com/vp/products/9783064906",
-   "season_kind": "시즌",
-   "peak_months": [
-    10,
-    11
-   ],
-   "created_at": "2026-10-20"
-  },
-  {
-   "id": "13762682316",
-   "group_id": "G10005207",
-   "title": "전라도 대봉감 10kg",
-   "category": "기타",
-   "image": "https://t4n9332.github.io/witak-images/images/G10005207_thumb.jpg",
-   "price_from": 51100,
-   "options": [
-    {
-     "name": "10kg (22-33과)",
-     "price": 51100,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13823976055",
-   "coupang_url": "https://www.coupang.com/vp/products/9783064906",
-   "season_kind": "시즌",
-   "peak_months": [
-    10,
-    11
-   ],
    "created_at": "2026-10-20"
   },
   {
@@ -6175,6 +6084,26 @@
    "created_at": "2026-10-21"
   },
   {
+   "id": "13762745951",
+   "group_id": "G10005001",
+   "title": "국내산(생물)갑오징어 1kg",
+   "category": "수산물",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005001_thumb.jpg",
+   "price_from": 16500,
+   "options": [
+    {
+     "name": "1kg (4-7미)",
+     "price": 16500,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13824040167",
+   "coupang_url": "https://www.coupang.com/vp/products/9749499128",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-10-21"
+  },
+  {
    "id": "13762745960",
    "group_id": "G10005001",
    "title": "국내산(생물)갑오징어 3kg·5kg",
@@ -6498,7 +6427,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13832758437",
-   "coupang_url": "",
+   "coupang_url": "https://www.coupang.com/vp/products/9869308092",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-26"
@@ -6528,7 +6457,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13837680576",
-   "coupang_url": "",
+   "coupang_url": "https://www.coupang.com/vp/products/9872062396",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-29"
@@ -6908,90 +6837,6 @@
    "created_at": "2026-10-30"
   },
   {
-   "id": "13778165364",
-   "group_id": "G10001826",
-   "title": "전라도 차량 단감(넙적 단감) 중과",
-   "category": "과일",
-   "image": "https://shop-phinf.pstatic.net/20261030_215/1793318644548uB4oz_JPEG/61335480683390385_382002946.jpg",
-   "price_from": 17800,
-   "options": [
-    {
-     "name": "3kg (16과내외)",
-     "price": 17800,
-     "soldout": false
-    },
-    {
-     "name": "5kg (26-30과)",
-     "price": 24700,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13839601596",
-   "coupang_url": "https://www.coupang.com/vp/products/9797710009",
-   "season_kind": "시즌",
-   "peak_months": [
-    10,
-    11
-   ],
-   "created_at": "2026-10-30"
-  },
-  {
-   "id": "13778165539",
-   "group_id": "G10001827",
-   "title": "전라도 차량 단감(넙적 단감) 소과",
-   "category": "과일",
-   "image": "https://shop-phinf.pstatic.net/20261030_215/1793318644548uB4oz_JPEG/61335480683390385_382002946.jpg",
-   "price_from": 14900,
-   "options": [
-    {
-     "name": "3kg (19과내외)",
-     "price": 14900,
-     "soldout": false
-    },
-    {
-     "name": "5kg (31-35과)",
-     "price": 19600,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13839601772",
-   "coupang_url": "https://www.coupang.com/vp/products/9797710146",
-   "season_kind": "시즌",
-   "peak_months": [
-    10,
-    11
-   ],
-   "created_at": "2026-10-30"
-  },
-  {
-   "id": "13778165699",
-   "group_id": "G10001825",
-   "title": "전라도 차량 단감(넙적 단감) 대과",
-   "category": "과일",
-   "image": "https://shop-phinf.pstatic.net/20261030_215/1793318644548uB4oz_JPEG/61335480683390385_382002946.jpg",
-   "price_from": 21500,
-   "options": [
-    {
-     "name": "3kg (13과내외)",
-     "price": 21500,
-     "soldout": false
-    },
-    {
-     "name": "5kg (21-25과)",
-     "price": 31300,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13839601931",
-   "coupang_url": "https://www.coupang.com/vp/products/9797710268",
-   "season_kind": "시즌",
-   "peak_months": [
-    10,
-    11
-   ],
-   "created_at": "2026-10-30"
-  },
-  {
    "id": "13778936546",
    "group_id": "G10004350",
    "title": "흑대추방울 토마토 1kg·2kg",
@@ -7110,29 +6955,6 @@
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-11-02"
-  },
-  {
-   "id": "13787317732",
-   "group_id": "G10005413",
-   "title": "(늘) 대하 새우 [생물]",
-   "category": "수산물",
-   "image": "https://t4n9332.github.io/witak-images/images/G10005413_thumb.jpg",
-   "price_from": 32800,
-   "options": [
-    {
-     "name": "1kg (25미내외)",
-     "price": 32800,
-     "soldout": false
-    }
-   ],
-   "naver_url": "https://smartstore.naver.com/3000company/products/13848822100",
-   "coupang_url": "",
-   "season_kind": "시즌",
-   "peak_months": [
-    9,
-    10
-   ],
-   "created_at": "2026-11-03"
   },
   {
    "id": "13789769623",
