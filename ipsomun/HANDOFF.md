@@ -5,7 +5,7 @@
   수정: `scripts/lib-toss-cred.mjs` 가 일시 장애를 구분하고, 이 사유로 멈춘 상태는 다음 회차에 복호화가 되면 스스로 해제한다. 접속 정보는 출력·열람하지 않았다. 12-22 09:30 회차의 `[자동 로그인]` 줄로 확인할 것.
 - 같이 고친 것: `--auto` 회차 로그인 실패 시에도 블로그·텔레그램 진행, 토스 전용 발급 3연속 실패 시 중단, 사이트맵 DB 실패 시 축소본 캐시 방지, GitHub 안전망 예약 시각·발송 시간대(KST 10~22시).
 - 검증: `npx tsc --noEmit` 통과, `npm test` 42/42, `node scripts/test-category.mjs` 67/67, 자동 로그인 4개 상황 모의 시험(복사본·가짜 계정, 시험 폴더 삭제 완료).
-- 변경 경로: `ipsomun/scripts/lib-toss-cred.mjs`, `ipsomun/scripts/toss-playwright.mjs`, `ipsomun/app/sitemap.ts`, `.github/workflows/daily-fallback.yml`, `인계서.md`, 이 파일. 12-22 로컬 main 에 커밋(푸시는 따로 하지 않음 — 매일 17:17 witak 산지직송 자동 푸시에 함께 올라간다). `git status -sb` 로 확인.
+- 변경 경로: `ipsomun/scripts/lib-toss-cred.mjs`, `ipsomun/scripts/toss-playwright.mjs`, `ipsomun/app/sitemap.ts`, `.github/workflows/daily-fallback.yml`, `인계서.md`, 이 파일. 12-22 `693d5e4` 로 main 에 커밋·푸시(운영자 요청).
 - 남은 것: 토스 링크 발급 화면 변경(12-09~) 진단, 구글 노출 0(9-24~) 대응 방향은 운영자 결정 대기, Neon 사용량 확인(12월 말 한도 재발 가능).
 - 임시 파일: 점검용 스크립트는 프로젝트 밖 작업 폴더에만 만들었고 삭제했다. 프로젝트 안 잔여 없음.
 
