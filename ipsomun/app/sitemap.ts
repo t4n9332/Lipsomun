@@ -44,8 +44,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       getAllCollectionSlugs(),
       getAllPostSlugs(),
     ]);
-  } catch {
-    // DB 미연결 시 기본 페이지만
+  } catch (e) {
+    // 운영 중(실행 시점)에 DB 조회가 실패하면 던진다. 삼키면 고정 페이지 44개뿐인 사이트맵이 ISR 캐시에
+    // 올라가 검색엔진이 그대로 읽는다 — 2026-12-20 구글 서치콘솔 '발견된 페이지 44'(정상 938),
+    // IndexNow 로그에도 11-30·12-09 에 44개가 찍혔다. 던지면 직전 정상본이 유지되고 다음 요청에 다시 만든다.
+    // 빌드 단계와 DB 미연결(로컬)에서는 예전처럼 기본 페이지만 낸다 — 빌드를 깨뜨리지 않는다.
+    const building = process.env.NEXT_PHASE === "phase-production-build";
+    if (process.env.DATABASE_URL && !building) throw e;
   }
   const today = kstToday();
   return [

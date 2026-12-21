@@ -1034,6 +1034,7 @@ async function runDiscover(config, page, catalog, products, maxSearches = 5) {
 const TOSS_ONLY_PER_RUN = Number(process.env.TOSS_ONLY_PER_RUN ?? 2);
 const TOSS_ONLY_TRIED_PATH = path.join(__dirname, ".toss-only-tried.json");
 const TOSS_ONLY_RETRY_DAYS = 7;
+const TOSS_ONLY_MAX_ISSUE_FAILS = 3;
 // 전환이 검증된 섹션을 먼저 (HIGH_CONVERSION = 토스가 알려주는 구매 전환 상위)
 const TOSS_ONLY_SECTION_BOOST = { HIGH_CONVERSION: 1.5, BEST_SELLING: 1.3, MOST_ISSUED: 1.2 };
 
@@ -1063,17 +1064,26 @@ async function runTossOnly(config, page, catalog, products, max = TOSS_ONLY_PER_
 
   console.log(`\n[토스 전용] 조건 맞는 인기상품 ${cands.length}개 중 최대 ${max}개 등록`);
   let created = 0;
+  let issueFails = 0; // 연속 발급 실패
   for (const c of cands) {
     if (created >= max) break;
+    // 발급이 연달아 실패하면 상품 탓이 아니라 발급 화면이 바뀐 것이다. 후보를 끝까지 도는 대신 멈춘다.
+    // 2026-12-09 09:30 회차가 후보 195개를 전부 열어 발급을 눌렀다(전부 실패) — 어뷰징 탐지에 걸릴 수 있는 모양새였다.
+    if (issueFails >= TOSS_ONLY_MAX_ISSUE_FAILS) {
+      console.log(`[토스 전용] 발급이 ${issueFails}번 연속 실패 — 발급 화면·API 변경 의심, 이번 회차는 중단`);
+      break;
+    }
     tried[c.title] = Date.now();
     try {
       const rows = await openCatalogPage(page, c);
       const row = rows.find((r) => r.title === c.title);
       const link = row ? await issueLinkByIndex(page, row.btnIndex) : null;
       if (!link) {
+        issueFails++;
         console.log(`  ✘ [${c.title.slice(0, 34)}] 쉐어링크 발급 실패`);
         continue;
       }
+      issueFails = 0;
       const v = await verifyIssuedLink(link, c.title);
       if (!v.ok) {
         console.log(`  ✘ [${c.title.slice(0, 34)}] 링크 검증 실패 — 실제 상품: ${v.actual?.slice(0, 35) ?? "확인 불가"}`);
@@ -1100,6 +1110,7 @@ async function runTossOnly(config, page, catalog, products, max = TOSS_ONLY_PER_
       );
       await page.waitForTimeout(800);
     } catch (e) {
+      issueFails++;
       console.log(`  ✘ [${c.title.slice(0, 30)}] ${e.message}`);
     }
   }
@@ -1425,7 +1436,16 @@ async function main() {
       console.log(`\n[${label}] ${new Date().toLocaleString("ko-KR")}`);
     }
     // 실패 시 알림·마커 처리는 main().then 거부 핸들러에서 (반쯤 만료된 경우까지 한 곳에서)
-    await ensureLoggedIn(page);
+    // 자동(--auto) 회차는 로그인 실패도 '토스 단계 실패'로 넘겨 블로그 발행·텔레그램 브리핑을 이어 간다.
+    // 전에는 여기서 바로 던져 아래 auto 블록에 닿지 못했다 — 세션이 끊긴 2026-12-19~21 사흘간
+    // 저녁 브리핑이 통째로 빠지고 아침 것은 GitHub 안전망(시각이 들쭉날쭉)에만 기댔다.
+    let loginError = null;
+    try {
+      await ensureLoggedIn(page);
+    } catch (e) {
+      if (!auto) throw e;
+      loginError = e;
+    }
 
     if (tossOnlyCli) {
       const config = JSON.parse(readFileSync(CONFIG_PATH, "utf8"));
@@ -1483,6 +1503,7 @@ async function main() {
       let updated = 0;
       let tossError = null;
       try {
+        if (loginError) throw loginError;
         r = await runMatch(config, page, { auto: true });
         if (r) {
           created = await runDiscover(config, page, r.catalog, r.products, DISCOVER_PER_RUN);

@@ -28,18 +28,38 @@ export const AUTOLOGIN_STATE_PATH = path.join(__dirname, ".toss-autologin.json")
 
 const SHARELINK_HOME = "https://sharelink.toss.im/home";
 const HOUR = 3600 * 1000;
+/** 복호화 실패로 멈출 때 disabled 문구의 머리말 — tryAutoLogin 이 이 사유만 다시 확인해 스스로 푼다 */
+const DECRYPT_DISABLED_PREFIX = "저장 정보를 풀 수 없음";
 const BACKOFF_VERIFY_MS = 6 * HOUR;
 const BACKOFF_CAPTCHA_MS = 24 * HOUR;
 const VERIFY_WAIT_MS = 3 * 60 * 1000;
 
 /* ---------- DPAPI (Windows PowerShell 5.1 + .NET ProtectedData) ---------- */
 
+const PS_TIMEOUT_MS = 60000;
+
+/**
+ * PowerShell 이 아예 못 떴거나 시간 안에 못 끝난 경우(status null)는 저장 정보와 무관한 일시 장애다.
+ * 2026-12-16 19:34 회차: PC 과부하로 20초 제한에 걸려 status null → '복호화 실패'로 기록돼 자동 로그인이
+ * 영구 중지됐고, 사흘 뒤 세션이 끊기자 한 번도 로그인을 시도하지 않았다(12-19~22 전 회차 실패).
+ * 그래서 일시 장애는 한 번 더 해 보고, 그래도 안 되면 transient 표시를 붙여 '중지'가 아닌 '다음 회차 재시도'로 넘긴다.
+ * 진짜 복호화 실패(다른 Windows 계정·PC)는 PowerShell 이 0 이 아닌 종료 코드와 오류 문구를 낸다.
+ */
 function runPs(script, stdinText) {
-  const r = spawnSync(
-    "powershell.exe",
-    ["-NoProfile", "-NonInteractive", "-EncodedCommand", Buffer.from(script, "utf16le").toString("base64")],
-    { input: stdinText, encoding: "utf8", timeout: 20000, windowsHide: true }
-  );
+  const run = () =>
+    spawnSync(
+      "powershell.exe",
+      ["-NoProfile", "-NonInteractive", "-EncodedCommand", Buffer.from(script, "utf16le").toString("base64")],
+      { input: stdinText, encoding: "utf8", timeout: PS_TIMEOUT_MS, windowsHide: true }
+    );
+  const stalled = (r) => Boolean(r.error) || r.status === null;
+  let r = run();
+  if (stalled(r)) r = run();
+  if (stalled(r)) {
+    const e = new Error(`DPAPI 처리 일시 실패 (${r.error?.code || r.signal || "응답 없음"})`);
+    e.transient = true;
+    throw e;
+  }
   if (r.status !== 0) throw new Error(`DPAPI 처리 실패 (${(r.stderr || "").trim().split("\n")[0] || r.status})`);
   return (r.stdout || "").trim();
 }
@@ -179,19 +199,41 @@ async function waitDashboard(page, ms) {
 export async function tryAutoLogin(page, { force = false, onVerify } = {}) {
   if (!hasCred()) return { ok: false, tried: false, why: "자동 로그인 정보 없음(node scripts/toss-cred.mjs 로 등록)" };
   const st = readState();
+  const TRANSIENT_WHY = "저장된 비밀번호를 푸는 데 일시적으로 실패(PC 과부하?) — 중지하지 않고 다음 회차에 다시 시도";
+
+  // '저장 정보를 풀 수 없음' 으로 멈춘 상태는 로그인 거절(비밀번호 틀림)이 아니라 이 PC에서 암호를 못 풀었다는 뜻이다.
+  // 지금 풀리면 그 사유가 사라진 것이므로 스스로 푼다. 로그인 거절로 멈춘 상태('로그인 화면에서 넘어가지 않음')는
+  // 계정 잠금 방지용이라 여기서 건드리지 않는다 — 그쪽은 운영자가 toss-cred.mjs 로 다시 저장해야 풀린다.
+  let cred = null;
+  let disabled = st.disabled;
+  if (!force && disabled && String(disabled).startsWith(DECRYPT_DISABLED_PREFIX)) {
+    try {
+      cred = loadCred();
+      disabled = null;
+      writeState({ ...st, disabled: null, lastResult: "복호화 재확인 성공(중지 해제)", lastAttempt: new Date().toISOString() });
+    } catch (e) {
+      if (e.transient) return { ok: false, tried: false, why: TRANSIENT_WHY };
+      // 여전히 못 푼다 — 중지 유지
+    }
+  }
   if (!force) {
-    if (st.disabled) return { ok: false, tried: false, why: `자동 로그인 중지됨: ${st.disabled}` };
+    if (disabled) return { ok: false, tried: false, why: `자동 로그인 중지됨: ${disabled}` };
     if (st.retryAfter && Date.now() < Date.parse(st.retryAfter)) {
       return { ok: false, tried: false, why: `자동 로그인 대기 중(${st.lastResult || "?"}, ${st.retryAfter} 이후 재시도)` };
     }
   }
 
-  let cred;
-  try {
-    cred = loadCred();
-  } catch (e) {
-    record("복호화 실패", { disabled: `저장 정보를 풀 수 없음 — 다시 저장 필요 (${e.message})` });
-    return { ok: false, tried: false, why: "저장된 비밀번호를 풀 수 없음(다른 Windows 계정·PC?) — toss-cred.mjs 로 다시 저장" };
+  if (!cred) {
+    try {
+      cred = loadCred();
+    } catch (e) {
+      if (e.transient) {
+        record("복호화 일시 실패");
+        return { ok: false, tried: false, why: TRANSIENT_WHY };
+      }
+      record("복호화 실패", { disabled: `${DECRYPT_DISABLED_PREFIX} — 다시 저장 필요 (${e.message})` });
+      return { ok: false, tried: false, why: "저장된 비밀번호를 풀 수 없음(다른 Windows 계정·PC?) — toss-cred.mjs 로 다시 저장" };
+    }
   }
 
   try {
