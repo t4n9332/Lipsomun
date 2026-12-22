@@ -1206,6 +1206,25 @@ async function runCoupangRecheck(config, products, max = COUPANG_RECHECK_PER_RUN
   return updated;
 }
 
+/** 토스 단계가 실패한 회차에서 갱신한 쿠팡 가격 수 — 실패 [요약] 줄에 싣는다 */
+let failedRunUpdated = 0;
+
+/**
+ * 토스 단계가 실패해도(로그인 끊김·카탈로그 수집 실패) 쿠팡 가격 재확인은 돌린다.
+ * 재확인은 사이트 API 만 쓰고 토스 로그인이 필요 없는데, 전에는 토스 단계 끝에 붙어 있어
+ * 세션이 끊긴 2026-12-19 부터 가격비교 상품의 쿠팡 가격까지 함께 굳었다.
+ * 여기서 난 오류는 던지지 않는다 — 원래 실패 원인이 그대로 알림·[요약]에 남아야 한다.
+ */
+async function recheckAfterTossFailure() {
+  try {
+    const config = JSON.parse(readFileSync(CONFIG_PATH, "utf8"));
+    const { products } = await siteApi(config, "GET", "/api/admin/products?limit=10000");
+    failedRunUpdated = await runCoupangRecheck(config, products);
+  } catch (e) {
+    console.log(`[쿠팡 재확인] 실패: ${String(e?.message || e).split("\n")[0]}`);
+  }
+}
+
 /* ---------- 자동 모드 3단계: 기존 토스 링크 가격 갱신 ---------- */
 
 /**
@@ -1439,11 +1458,12 @@ async function main() {
     // 자동(--auto) 회차는 로그인 실패도 '토스 단계 실패'로 넘겨 블로그 발행·텔레그램 브리핑을 이어 간다.
     // 전에는 여기서 바로 던져 아래 auto 블록에 닿지 못했다 — 세션이 끊긴 2026-12-19~21 사흘간
     // 저녁 브리핑이 통째로 빠지고 아침 것은 GitHub 안전망(시각이 들쭉날쭉)에만 기댔다.
+    // 매칭 전용 회차도 넘긴다 — 쿠팡 가격 재확인을 돌린 뒤 같은 오류로 끝낸다.
     let loginError = null;
     try {
       await ensureLoggedIn(page);
     } catch (e) {
-      if (!auto) throw e;
+      if (!auto && !matchOnly) throw e;
       loginError = e;
     }
 
@@ -1476,14 +1496,23 @@ async function main() {
     if (matchOnly) {
       // 매칭·역매칭·가격갱신만 실행 (블로그 발행·텔레그램 발송 없음).
       // 하루 중 여러 번 돌려 가격비교 상품을 늘리는 용도.
-      const config = JSON.parse(readFileSync(CONFIG_PATH, "utf8"));
-      const r = await runMatch(config, page, { auto: true });
+      let config;
+      let r = null;
       let created = 0;
       let updated = 0;
-      if (r) {
-        created = await runDiscover(config, page, r.catalog, r.products, DISCOVER_PER_RUN);
-        updated = await runPriceRefresh(config, r.catalog, r.products);
-        updated += await runCoupangRecheck(config, r.products);
+      try {
+        if (loginError) throw loginError;
+        config = JSON.parse(readFileSync(CONFIG_PATH, "utf8"));
+        r = await runMatch(config, page, { auto: true });
+        if (r) {
+          created = await runDiscover(config, page, r.catalog, r.products, DISCOVER_PER_RUN);
+          updated = await runPriceRefresh(config, r.catalog, r.products);
+          updated += await runCoupangRecheck(config, r.products);
+        }
+      } catch (e) {
+        console.log(`[토스 단계 실패] ${String(e.message || e).split("\n")[0]} — 쿠팡 가격 재확인은 계속 진행`);
+        await recheckAfterTossFailure();
+        throw e; // exit 1·만료 알림·[요약] 실패 기록은 그대로
       }
       printRunSummary("match-only", r, created, updated);
       if (r) await siteApi(config, "POST", "/api/admin/heartbeat", { job: "toss-local" }).catch((e) =>
@@ -1513,7 +1542,8 @@ async function main() {
         }
       } catch (e) {
         tossError = e;
-        console.log(`[토스 단계 실패] ${String(e.message || e).split("\n")[0]} — 블로그·알림은 계속 진행`);
+        console.log(`[토스 단계 실패] ${String(e.message || e).split("\n")[0]} — 쿠팡 재확인·블로그·알림은 계속 진행`);
+        await recheckAfterTossFailure(); // 블로그·브리핑이 새 가격을 읽도록 먼저
       }
       // 그날 데이터로 블로그 리포트 자동 발행 (하루 1개, 이미 있으면 건너뜀)
       try {
@@ -1588,7 +1618,7 @@ main().then(
     }
     // 실패도 [요약] 한 줄로 — grep "\[요약\]" 하나로 성공률·실패 사유를 볼 수 있게
     const reason = String(e?.message || e).split("\n")[0].slice(0, 80);
-    printRunSummary(mode, null, 0, 0, `실패(${reason})`);
+    printRunSummary(mode, null, 0, failedRunUpdated, `실패(${reason})`);
     finish(1);
   }
 );
