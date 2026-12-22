@@ -38,6 +38,19 @@ export function generateStaticParams() {
 
 const SITE = process.env.SITE_URL || "https://lipsomun.co.kr";
 
+/**
+ * 상품 페이지는 구글에서만 색인을 뺀다(운영자 결정 2026-12-22).
+ * 구글이 2026-09-24 스팸 업데이트 이후 사이트 전체 노출을 0으로 눌러, 대량 생성으로 보이는
+ * 상품 페이지를 구글 색인에서 걷어낸다. 네이버·빙 등은 그대로 색인한다.
+ * 구글이 이 태그를 읽어야 빠지므로 robots.txt 로 막거나 사이트맵에서 빼지 말 것.
+ * 되돌리려면 아래 googleBot 의 index 를 true 로 바꾼다.
+ */
+const GOOGLE_NOINDEX: Metadata["robots"] = {
+  index: true,
+  follow: true,
+  googleBot: { index: false, follow: true },
+};
+
 /** 비공개 상품의 이동 대상: 같은 카테고리('기타'는 빈 페이지라 홈) */
 function hiddenTarget(category: string): string {
   return category && category !== "기타" ? `/category/${encodeURIComponent(category)}` : "/";
@@ -75,14 +88,14 @@ export async function generateMetadata({
 
   // 리뷰 본문이 없는 상품은 색인에서 뺀다. 제목·사진·가격·버튼뿐인 페이지는
   // thin affiliate content로 평가돼 사이트 전체를 끌어내린다. 링크는 따라가게 둬서
-  // 내부 순회는 막지 않는다. 리뷰를 채우면 자동으로 다시 색인 대상이 된다.
+  // 내부 순회는 막지 않는다. 리뷰를 채우면 자동으로 다시 색인 대상이 된다(구글 제외 — GOOGLE_NOINDEX).
   const thin = !product.review?.trim() && !product.pros?.trim() && !product.cons?.trim();
 
   return {
     title,
     description: desc,
     alternates: { canonical: url },
-    ...(thin ? { robots: { index: false, follow: true } } : {}),
+    robots: thin ? { index: false, follow: true } : GOOGLE_NOINDEX,
     openGraph: {
       title,
       description: desc,
