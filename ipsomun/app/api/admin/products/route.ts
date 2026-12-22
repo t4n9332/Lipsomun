@@ -4,10 +4,12 @@ import {
   adminCountProducts,
   createProduct,
   updateProduct,
+  getById,
   type ProductInput,
 } from "@/lib/db";
 import { isAdmin } from "@/lib/auth";
 import { revalidatePath } from "next/cache";
+import { revalidateProduct } from "@/lib/revalidate";
 
 export const dynamic = "force-dynamic";
 
@@ -72,7 +74,9 @@ export async function POST(req: Request) {
 
   const created = [];
   for (const p of inputs.slice(0, 30)) {
-    created.push(await createProduct(p));
+    const product = await createProduct(p);
+    created.push(product);
+    revalidateProduct(product.slug); // 등록 전에 열려 404 로 캐시됐을 수 있다
   }
 
   revalidatePath("/");
@@ -88,12 +92,15 @@ export async function PUT(req: Request) {
   if (!p?.id || !p.title?.trim()) {
     return NextResponse.json({ error: "id와 title이 필요합니다" }, { status: 400 });
   }
+  const before = await getById(p.id);
   const product = await updateProduct(p);
   if (!product) {
     return NextResponse.json({ error: "제품을 찾을 수 없습니다" }, { status: 404 });
   }
 
   revalidatePath("/");
-  revalidatePath(`/p/${product.slug}`);
+  revalidateProduct(product.slug);
+  // 제목을 바꾸면 주소도 바뀐다 — 옛 주소에 이전 화면이 남지 않게
+  if (before && before.slug !== product.slug) revalidateProduct(before.slug);
   return NextResponse.json({ product });
 }

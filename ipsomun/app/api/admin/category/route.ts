@@ -3,6 +3,7 @@ import { getById, setProductCategory } from "@/lib/db";
 import { isAdmin } from "@/lib/auth";
 import { CATEGORIES } from "@/lib/util";
 import { revalidatePath } from "next/cache";
+import { revalidateProduct } from "@/lib/revalidate";
 
 export const dynamic = "force-dynamic";
 
@@ -28,7 +29,7 @@ export async function POST(req: Request) {
   }
   const before = product.category;
   await setProductCategory(productId, category);
-  revalidatePath(`/p/${product.slug}`);
+  revalidateProduct(product.slug);
   revalidatePath(`/category/${encodeURIComponent(before)}`);
   revalidatePath(`/category/${encodeURIComponent(category)}`);
   revalidatePath("/");

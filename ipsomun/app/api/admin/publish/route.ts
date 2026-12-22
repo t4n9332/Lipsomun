@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { getById, setProductPublished } from "@/lib/db";
 import { isAdmin } from "@/lib/auth";
 import { revalidatePath } from "next/cache";
+import { revalidateProduct } from "@/lib/revalidate";
 
 export const dynamic = "force-dynamic";
 
@@ -26,7 +27,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "제품을 찾을 수 없습니다" }, { status: 404 });
   }
   await setProductPublished(productId, published);
-  revalidatePath(`/p/${product.slug}`);
+  revalidateProduct(product.slug);
   revalidatePath("/");
   return NextResponse.json({ ok: true, productId, slug: product.slug, published });
 }

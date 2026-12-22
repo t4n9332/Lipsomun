@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { getById, updateReviewContent } from "@/lib/db";
 import { isAdmin } from "@/lib/auth";
 import { revalidatePath } from "next/cache";
+import { revalidateProduct } from "@/lib/revalidate";
 
 export const dynamic = "force-dynamic";
 
@@ -32,7 +33,7 @@ export async function POST(req: Request) {
     typeof cons === "string" ? cons.trim() : "",
     typeof description === "string" ? description.trim() : undefined
   );
-  revalidatePath(`/p/${product.slug}`);
+  revalidateProduct(product.slug);
   revalidatePath("/");
   return NextResponse.json({ ok: true, productId, slug: product.slug });
 }

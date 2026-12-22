@@ -25,9 +25,10 @@ import PriceHistoryChart from "@/components/PriceHistoryChart";
 import ViewTracker from "@/components/ViewTracker";
 import { FarmCrossSell } from "@/components/FarmCrossSell";
 
-// 방문마다 서버 렌더 + DB 조회를 하면 TTFB가 1초를 넘는다. 10분 캐시로 CDN이
-// 바로 응답하게 하고, 가격이 바뀌면 다음 재생성 때 반영된다.
-export const revalidate = 600;
+// 방문마다 서버 렌더 + DB 조회를 하면 TTFB가 1초를 넘는다. 6시간 캐시로 CDN이 바로 응답하게
+// 하고, 가격·리뷰·공개 여부가 바뀌면 lib/revalidate.ts 가 그 페이지를 즉시 비운다.
+// (10분이던 때는 봇이 상품 892개를 훑을 때마다 DB 를 깨웠다 — Neon 무료 한도 절약, 2026-12-22)
+export const revalidate = 21600;
 
 // 동적 세그먼트는 generateStaticParams가 없으면 revalidate를 무시하고 매 요청
 // 서버 렌더로 떨어진다. 빈 배열을 주면 빌드 때는 아무것도 만들지 않고(빌드 시간

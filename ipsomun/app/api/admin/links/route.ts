@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getById, upsertLink, q } from "@/lib/db";
 import { isAdmin } from "@/lib/auth";
+import { revalidateProduct } from "@/lib/revalidate";
 import { revalidatePath } from "next/cache";
 
 export const dynamic = "force-dynamic";
@@ -36,7 +37,7 @@ export async function POST(req: Request) {
   if (platform === "coupang" && typeof price === "number" && price > 0) {
     await q(`UPDATE products SET price = $1 WHERE id = $2`, [Math.round(price), productId]);
   }
-  revalidatePath(`/p/${product.slug}`);
+  revalidateProduct(product.slug);
   return NextResponse.json({ ok: true, productId, platform });
 }
 
@@ -64,7 +65,7 @@ export async function DELETE(req: Request) {
     `DELETE FROM affiliate_links WHERE product_id = $1 AND platform = $2 RETURNING id`,
     [productId, String(platform)]
   );
-  revalidatePath(`/p/${product.slug}`);
+  revalidateProduct(product.slug);
   revalidatePath("/");
   return NextResponse.json({ ok: true, removed: rows.length });
 }

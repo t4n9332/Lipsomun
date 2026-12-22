@@ -10,6 +10,7 @@ import {
   claimDailyRun,
 } from "@/lib/db";
 import { cronOrAdmin } from "@/lib/auth";
+import { revalidateAllProducts } from "@/lib/revalidate";
 import { sendPushToAll, sendFavoritePriceDropPush } from "@/lib/push";
 import { sendAdminAlert, escHtml } from "@/lib/telegram";
 
@@ -52,6 +53,9 @@ export async function GET(req: Request) {
   } catch (e) {
     snapshotError = e instanceof Error ? e.message : String(e);
   }
+  // 가격 그래프·역대 최저가와 아래 딜 교체를 상품 페이지에 반영한다. 실제로 비워지는 때는 이 요청이
+  // 끝날 때라, 골드박스 API 가 실패해 일찍 끝나는 경로까지 여기 한 번으로 덮는다.
+  revalidateAllProducts();
 
   try {
     const items = await withRetry(() => goldboxProducts(20));

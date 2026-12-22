@@ -8,6 +8,7 @@ import {
   unsetDealsBySource,
 } from "@/lib/db";
 import { cronOrAdmin } from "@/lib/auth";
+import { revalidateAllProducts } from "@/lib/revalidate";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
@@ -54,6 +55,7 @@ export async function GET(req: Request) {
     }
 
     const cleared = await unsetDealsBySource(SOURCE);
+    revalidateAllProducts(); // 딜 해제·가격 갱신을 상품 페이지에 반영 (이 요청이 끝날 때 비워진다)
 
     let created = 0;
     let revived = 0;

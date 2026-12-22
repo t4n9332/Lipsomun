@@ -3,8 +3,10 @@
 import { redirect } from "next/navigation";
 import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
+import { revalidateProduct } from "@/lib/revalidate";
 import {
   deleteProduct,
+  getById,
   toggleProductField,
   recentLoginFailures,
   recordLoginFailure,
@@ -41,7 +43,9 @@ async function guard() {
 export async function deleteProductAction(formData: FormData) {
   await guard();
   const id = String(formData.get("id"));
+  const product = await getById(id);
   await deleteProduct(id);
+  if (product) revalidateProduct(product.slug);
   revalidatePath("/admin");
   revalidatePath("/");
 }
@@ -52,6 +56,8 @@ export async function toggleAction(formData: FormData) {
   const field = String(formData.get("field"));
   if (field === "isDeal" || field === "isPublished") {
     await toggleProductField(id, field);
+    const product = await getById(id);
+    if (product) revalidateProduct(product.slug);
   }
   revalidatePath("/admin");
   revalidatePath("/");
