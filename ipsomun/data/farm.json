@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:20+09:00",
+ "generated_at": "2026-12-26T17:17+09:00",
  "store": {
   "name": "백납",
   "naver_url": "https://smartstore.naver.com/3000company"
@@ -54,7 +54,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13732214742",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504179",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965036",
    "season_kind": "시즌",
    "peak_months": [
     8,
@@ -83,7 +83,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13732214746",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504179",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965036",
    "season_kind": "시즌",
    "peak_months": [
     8,
@@ -906,7 +906,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13745770175",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504422",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965214",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-04"
@@ -926,7 +926,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13745770184",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504422",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965214",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-04"
@@ -1101,7 +1101,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13745784557",
-   "coupang_url": "https://www.coupang.com/vp/products/9878506750",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964558",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -1494,7 +1494,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13745895023",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504474",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965300",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-04"
@@ -1514,7 +1514,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13745902353",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504534",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965401",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-04"
@@ -1594,7 +1594,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13745911361",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504566",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965448",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-04"
@@ -1993,7 +1993,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778428280",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504639",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965506",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -2669,7 +2669,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778546257",
-   "coupang_url": "https://www.coupang.com/vp/products/9878503276",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964334",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -3094,7 +3094,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778659056",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504864",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965667",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -3149,7 +3149,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778665716",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504790",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965620",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -3354,7 +3354,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778692390",
-   "coupang_url": "https://www.coupang.com/vp/products/9878503440",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964381",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -3677,7 +3677,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13807248210",
-   "coupang_url": "https://www.coupang.com/vp/products/9878503925",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964827",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-13"
@@ -3842,7 +3842,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13810564910",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504026",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964927",
    "season_kind": "시즌",
    "peak_months": [
     9,
@@ -3947,7 +3947,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13814648704",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504724",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965573",
    "season_kind": "시즌",
    "peak_months": [
     9,
@@ -4002,7 +4002,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13821366725",
-   "coupang_url": "https://www.coupang.com/vp/products/9878505196",
+   "coupang_url": "https://www.coupang.com/vp/products/9885966103",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-19"
@@ -4022,7 +4022,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13821366777",
-   "coupang_url": "https://www.coupang.com/vp/products/9878505196",
+   "coupang_url": "https://www.coupang.com/vp/products/9885966103",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-19"
@@ -4047,7 +4047,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13821376551",
-   "coupang_url": "https://www.coupang.com/vp/products/9878505291",
+   "coupang_url": "https://www.coupang.com/vp/products/9885966169",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-19"
@@ -4067,7 +4067,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13821376594",
-   "coupang_url": "https://www.coupang.com/vp/products/9878505291",
+   "coupang_url": "https://www.coupang.com/vp/products/9885966169",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-19"
@@ -4535,7 +4535,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13829787198",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504105",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964947",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -4560,7 +4560,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13829787206",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504105",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964947",
    "season_kind": "시즌",
    "peak_months": [
     11,
@@ -4619,7 +4619,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13830754081",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504236",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965080",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-25"
@@ -4649,7 +4649,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13830787325",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504337",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965131",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-25"
@@ -4674,7 +4674,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13832393857",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504966",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965731",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-26"
@@ -4694,7 +4694,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13832393874",
-   "coupang_url": "https://www.coupang.com/vp/products/9878504966",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965731",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-26"
@@ -4724,7 +4724,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13832758437",
-   "coupang_url": "https://www.coupang.com/vp/products/9878505024",
+   "coupang_url": "https://www.coupang.com/vp/products/9885965824",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-10-26"
@@ -5128,7 +5128,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13845385799",
-   "coupang_url": "https://www.coupang.com/vp/products/9878503684",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964631",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-11-02"
@@ -5153,7 +5153,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13845393650",
-   "coupang_url": "https://www.coupang.com/vp/products/9878503781",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964705",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-11-02"
@@ -5173,7 +5173,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13845403169",
-   "coupang_url": "https://www.coupang.com/vp/products/9878503839",
+   "coupang_url": "https://www.coupang.com/vp/products/9885964756",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-11-02"
