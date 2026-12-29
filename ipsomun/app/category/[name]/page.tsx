@@ -1,3 +1,4 @@
+import { publicList, ListUnavailable } from "@/lib/public-list";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getByCategory, withLinks } from "@/lib/db";
@@ -49,7 +50,8 @@ export default async function CategoryPage({
   const category = decodeURIComponent(name);
   // 목록에 없는 카테고리는 빈 페이지(200) 대신 404 — 소프트 404·무한 URL 방지
   if (!(CATEGORIES as readonly string[]).includes(category)) notFound();
-  const items = await withLinks(await getByCategory(category, TOP));
+  const items = await publicList(async () => withLinks(await getByCategory(category, TOP)));
+  if (!items) return <ListUnavailable title={category} />;
 
   const jsonLd = {
     "@context": "https://schema.org",

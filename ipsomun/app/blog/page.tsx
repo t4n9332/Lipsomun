@@ -1,3 +1,4 @@
+import { publicList, ListUnavailable } from "@/lib/public-list";
 import Link from "next/link";
 import { getPosts } from "@/lib/db";
 import { won } from "@/lib/util";
@@ -30,7 +31,8 @@ function parseMeta(content: string): ParsedMeta | null {
 }
 
 export default async function BlogListPage() {
-  const posts = await getPosts(60);
+  const posts = await publicList(() => getPosts(60));
+  if (!posts) return <ListUnavailable title="가격비교 리포트" />;
 
   return (
     <section className="section">

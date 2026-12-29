@@ -1,3 +1,4 @@
+import { publicList, ListUnavailable } from "@/lib/public-list";
 import { getPriceCompareProducts } from "@/lib/db";
 import CompareCard, { comparePrices } from "@/components/CompareCard";
 import PushSubscribeButton from "@/components/PushSubscribeButton";
@@ -11,7 +12,9 @@ export const metadata = {
 };
 
 export default async function ComparePage() {
-  const items = (await getPriceCompareProducts(200)).sort(
+  const products = await publicList(() => getPriceCompareProducts(200));
+  if (!products) return <ListUnavailable title="쿠팡 vs 토스 가격비교" />;
+  const items = products.sort(
     (a, b) => comparePrices(b).savings - comparePrices(a).savings
   );
 

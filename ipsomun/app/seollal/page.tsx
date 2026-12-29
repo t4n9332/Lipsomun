@@ -1,3 +1,4 @@
+import { publicList } from "@/lib/public-list";
 import type { Metadata } from "next";
 import Link from "next/link";
 import farm from "@/data/farm.json";
@@ -48,7 +49,7 @@ const PARTNER_GROUPS: { label: string; note: string; test: (p: { title: string; 
 
 export default async function SeollalPage() {
   const gifts = farmGiftItems(farm.items as FarmItem[]);
-  const partner = await withLinks(await getGiftSetProducts(48)).catch(() => []);
+  const partner = (await publicList(async () => withLinks(await getGiftSetProducts(48)))) ?? [];
   const used = new Set<string>();
   const partnerGroups = [...PARTNER_GROUPS, { label: "그 밖의 선물", note: "", test: () => true }]
     .map((g) => {

@@ -1,3 +1,4 @@
+import { publicList, ListUnavailable } from "@/lib/public-list";
 import { getDeals, withLinks } from "@/lib/db";
 import ProductCard from "@/components/ProductCard";
 import ListInsight from "@/components/ListInsight";
@@ -7,7 +8,8 @@ export const revalidate = 300; // 오늘의 딜
 export const metadata = { title: "오늘의 딜", alternates: { canonical: "/deals" } };
 
 export default async function DealsPage() {
-  const deals = await withLinks(await getDeals(60));
+  const deals = await publicList(async () => withLinks(await getDeals(60)));
+  if (!deals) return <ListUnavailable title="오늘의 딜" />;
 
   return (
     <section className="section">

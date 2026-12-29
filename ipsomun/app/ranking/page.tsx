@@ -1,3 +1,4 @@
+import { publicList, ListUnavailable } from "@/lib/public-list";
 import { getPopular, withLinks } from "@/lib/db";
 import ProductCard from "@/components/ProductCard";
 import ListInsight from "@/components/ListInsight";
@@ -6,7 +7,8 @@ export const revalidate = 600; // 랭킹
 export const metadata = { title: "인기 랭킹", alternates: { canonical: "/ranking" } };
 
 export default async function RankingPage() {
-  const items = await withLinks(await getPopular(30));
+  const items = await publicList(async () => withLinks(await getPopular(30)));
+  if (!items) return <ListUnavailable title="인기 랭킹" />;
 
   return (
     <section className="section">
