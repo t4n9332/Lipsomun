@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:18+09:00",
+ "generated_at": "2026-12-29T17:17+09:00",
  "store": {
   "name": "백납",
   "naver_url": "https://smartstore.naver.com/3000company"
@@ -2123,7 +2123,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778433372",
-   "coupang_url": "https://www.coupang.com/vp/products/9882004759",
+   "coupang_url": "https://www.coupang.com/vp/products/9888242862",
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-09-28"
@@ -2278,7 +2278,7 @@
     }
    ],
    "naver_url": "https://smartstore.naver.com/3000company/products/13778438771",
-   "coupang_url": "https://www.coupang.com/vp/products/9882004703",
+   "coupang_url": "https://www.coupang.com/vp/products/9888242778",
    "season_kind": "시즌",
    "peak_months": [
     1,
@@ -5278,6 +5278,377 @@
    "season_kind": "상시",
    "peak_months": [],
    "created_at": "2026-11-11"
+  },
+  {
+   "id": "13919213463",
+   "group_id": "G10005887",
+   "title": "국내산 수미감자 대",
+   "category": "채소",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005887_v2_98f15791d366_thumb.jpg",
+   "price_from": 9500,
+   "options": [
+    {
+     "name": "3kg(대)",
+     "price": 9500,
+     "soldout": false
+    },
+    {
+     "name": "5kg(대)",
+     "price": 11700,
+     "soldout": false
+    },
+    {
+     "name": "10kg(대)",
+     "price": 19000,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981448715",
+   "coupang_url": "https://www.coupang.com/vp/products/9888307298",
+   "season_kind": "시즌",
+   "peak_months": [
+    10,
+    11
+   ],
+   "created_at": "2026-12-28"
+  },
+  {
+   "id": "13919556688",
+   "group_id": "G10005863",
+   "title": "남해안 피꼬막 1kg(20-25미)·2kg(40-50미)",
+   "category": "기타",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005863_v2_04584d1ea4f1_thumb.jpg",
+   "price_from": 10000,
+   "options": [
+    {
+     "name": "1kg(20-25미)",
+     "price": 10000,
+     "soldout": false
+    },
+    {
+     "name": "2kg(40-50미)",
+     "price": 13700,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981794624",
+   "coupang_url": "https://www.coupang.com/vp/products/9888515308",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919556727",
+   "group_id": "G10005863",
+   "title": "남해안 피꼬막 5kg(90-120미)",
+   "category": "기타",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005863_v2_04584d1ea4f1_thumb.jpg",
+   "price_from": 22700,
+   "options": [
+    {
+     "name": "5kg(90-120미)",
+     "price": 22700,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981794663",
+   "coupang_url": "https://www.coupang.com/vp/products/9888515308",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919557218",
+   "group_id": "G10005824",
+   "title": "통영 하프셀(반 깐굴) 1단",
+   "category": "수산물",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005824_v2_d0357ede8003_thumb.jpg",
+   "price_from": 20200,
+   "options": [
+    {
+     "name": "1단(25미내외)",
+     "price": 20200,
+     "soldout": false
+    },
+    {
+     "name": "1단(25미내외) ×2개",
+     "price": 34500,
+     "soldout": false
+    },
+    {
+     "name": "1단(25미내외) ×3개",
+     "price": 48700,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981795154",
+   "coupang_url": "",
+   "season_kind": "시즌",
+   "peak_months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919557818",
+   "group_id": "G10005662",
+   "title": "담양 설향딸기 C 대과",
+   "category": "과일",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005662_v2_79d452bf23c9_thumb.jpg",
+   "price_from": 24600,
+   "options": [
+    {
+     "name": "500g(대과/팩당20-24과)",
+     "price": 24600,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981795756",
+   "coupang_url": "https://www.coupang.com/vp/products/9888515613",
+   "season_kind": "시즌",
+   "peak_months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919558537",
+   "group_id": "G10005706",
+   "title": "통영생굴 ★ 1kg",
+   "category": "수산물",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005706_v2_f61ee267eb2c_thumb.jpg",
+   "price_from": 20000,
+   "options": [
+    {
+     "name": "1kg",
+     "price": 20000,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981796412",
+   "coupang_url": "",
+   "season_kind": "시즌",
+   "peak_months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919558589",
+   "group_id": "G10005706",
+   "title": "통영 생굴 1kg 3개 또는 5개",
+   "category": "수산물",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005706_v2_f61ee267eb2c_thumb.jpg",
+   "price_from": 48300,
+   "options": [
+    {
+     "name": "1kg ×3개",
+     "price": 48300,
+     "soldout": false
+    },
+    {
+     "name": "1kg ×5개",
+     "price": 76600,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981796535",
+   "coupang_url": "",
+   "season_kind": "시즌",
+   "peak_months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919687994",
+   "group_id": "G10002030",
+   "title": "시나노골드 난좌포장 중소과 [정품]",
+   "category": "기타",
+   "image": "https://t4n9332.github.io/witak-images/images/G10002030_v2_458ecbb0c7ea_thumb.jpg",
+   "price_from": 37200,
+   "options": [
+    {
+     "name": "5kg(중소과/20-25과)",
+     "price": 37200,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981926628",
+   "coupang_url": "https://www.coupang.com/vp/products/9888578057",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919688492",
+   "group_id": "G10002033",
+   "title": "시나노골드 난좌포장 소과 [정품]",
+   "category": "기타",
+   "image": "https://t4n9332.github.io/witak-images/images/G10002033_v2_96fff7b5320f_thumb.jpg",
+   "price_from": 28900,
+   "options": [
+    {
+     "name": "5kg(소과/27-34과)",
+     "price": 28900,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981927096",
+   "coupang_url": "https://www.coupang.com/vp/products/9888578218",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919691623",
+   "group_id": "G10002031",
+   "title": "시나노골드 에어셀포장 중소과 [정품]",
+   "category": "기타",
+   "image": "https://t4n9332.github.io/witak-images/images/G10002031_v2_5c9905b9d89f_thumb.jpg",
+   "price_from": 18600,
+   "options": [
+    {
+     "name": "2kg(중소과/8-10과)",
+     "price": 18600,
+     "soldout": false
+    },
+    {
+     "name": "3kg(중소과/12-15과)",
+     "price": 25100,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981930264",
+   "coupang_url": "https://www.coupang.com/vp/products/9888579889",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919691844",
+   "group_id": "G10002034",
+   "title": "시나노골드 에어셀포장 소과 [정품]",
+   "category": "기타",
+   "image": "https://t4n9332.github.io/witak-images/images/G10002034_v2_fbe915ae8a68_thumb.jpg",
+   "price_from": 15200,
+   "options": [
+    {
+     "name": "2kg(소과 / 11-13과)",
+     "price": 15200,
+     "soldout": false
+    },
+    {
+     "name": "3kg(소과/16-21과)",
+     "price": 20800,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981930483",
+   "coupang_url": "https://www.coupang.com/vp/products/9888580039",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919692363",
+   "group_id": "G10005891",
+   "title": "국내산 수미감자 중",
+   "category": "채소",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005891_v2_39a483b33ff7_thumb.jpg",
+   "price_from": 8000,
+   "options": [
+    {
+     "name": "3kg(중)",
+     "price": 8000,
+     "soldout": false
+    },
+    {
+     "name": "5kg(중)",
+     "price": 9500,
+     "soldout": false
+    },
+    {
+     "name": "7kg(중)",
+     "price": 11700,
+     "soldout": false
+    },
+    {
+     "name": "10kg(중)",
+     "price": 14600,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981931003",
+   "coupang_url": "https://www.coupang.com/vp/products/9888580211",
+   "season_kind": "시즌",
+   "peak_months": [
+    10,
+    11
+   ],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919693391",
+   "group_id": "G10005809",
+   "title": "국내산 돌미나리 500g·1kg",
+   "category": "채소",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005809_v2_7f206ff46483_thumb.jpg",
+   "price_from": 11700,
+   "options": [
+    {
+     "name": "500g",
+     "price": 11700,
+     "soldout": false
+    },
+    {
+     "name": "1kg",
+     "price": 17800,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981932037",
+   "coupang_url": "https://www.coupang.com/vp/products/9888580765",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-12-29"
+  },
+  {
+   "id": "13919693409",
+   "group_id": "G10005809",
+   "title": "국내산 돌미나리 2kg·4kg",
+   "category": "채소",
+   "image": "https://t4n9332.github.io/witak-images/images/G10005809_v2_7f206ff46483_thumb.jpg",
+   "price_from": 31400,
+   "options": [
+    {
+     "name": "2kg",
+     "price": 31400,
+     "soldout": false
+    },
+    {
+     "name": "4kg",
+     "price": 58400,
+     "soldout": false
+    }
+   ],
+   "naver_url": "https://smartstore.naver.com/3000company/products/13981932055",
+   "coupang_url": "https://www.coupang.com/vp/products/9888580765",
+   "season_kind": "상시",
+   "peak_months": [],
+   "created_at": "2026-12-29"
   }
  ]
 }
